@@ -3,7 +3,7 @@
 ## 目次
 
 1. **まえがき**
-  1. Androidについて
+  1. [Androidについて](https://github.com/mixi-inc/AndroidTraining/wiki/1.01.-Android-OS%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
   2. 開発環境の準備
   3. Androidプロジェクトの作成
   4. Androidアプリの基礎知識
