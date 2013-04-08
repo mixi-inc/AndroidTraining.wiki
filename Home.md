@@ -8,7 +8,7 @@
   3. [Androidプロジェクトの作成](https://github.com/mixi-inc/AndroidTraining/wiki/1.03.-Android%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E4%BD%9C%E6%88%90)
   4. [Androidアプリの基礎知識](https://github.com/mixi-inc/AndroidTraining/wiki/1.04.-Android%E3%81%AE%E5%9F%BA%E7%A4%8E%E7%9F%A5%E8%AD%98)
 2. **基礎編**
-  1. アプリの画面作成
+  1. [アプリの画面作成](https://github.com/mixi-inc/AndroidTraining/wiki/2.1.-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E7%94%BB%E9%9D%A2%E4%BD%9C%E6%88%90)
   2. アプリのリソース管理
   3. ActionBar
   4. インタラクション制御
