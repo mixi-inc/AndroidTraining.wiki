@@ -1,6 +1,6 @@
 ## Welcome to Android Development Training Course!
 
-## 目次
+### 目次
 
 1. **まえがき**
   1. [Androidについて](https://github.com/mixi-inc/AndroidTraining/wiki/1.01.-Android-OS%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
