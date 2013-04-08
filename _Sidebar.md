@@ -24,3 +24,7 @@
   5. セキュリティ
   6. 自動ビルド
   7. クラウド同期
+
+### その他
+
+[サイドバーを編集](https://github.com/mixi-inc/AndroidTraining/wiki/_Sidebar/_edit)
