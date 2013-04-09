@@ -1,4 +1,8 @@
+Android アプリ開発の基礎知識と実務スキルを身に付けるトレーニングコース
+
 ## Welcome to Android Development Training Course!
+
+このWikiでは、主に座学としての解説と、それぞれの章での課題について記述しています。
 
 ### 目次
 
@@ -28,6 +32,8 @@
   7. クラウド同期
 
 ### 参考文献
+
+特に、公式のリファレンスであるAndroid Developersは、必ず読んでおきましょう。
 
 - [Android Developers](http://developer.android.com/index.html)
 - [プログラミング Android](http://amzn.to/wr7Yi6)
