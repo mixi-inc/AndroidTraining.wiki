@@ -11,12 +11,13 @@
   1. [アプリの画面作成](https://github.com/mixi-inc/AndroidTraining/wiki/2.01.-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E7%94%BB%E9%9D%A2%E4%BD%9C%E6%88%90)
   2. [アプリのリソース管理](https://github.com/mixi-inc/AndroidTraining/wiki/2.02-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9%E7%AE%A1%E7%90%86)
   3. ActionBarとインタラクション制御
-  4. メッセージング
-  5. 直列化とコレクション
-  6. 非同期処理
-  7. ネットワーク通信
-  8. データベース
-  9. テスト
+  4. ListViewとViewPager
+  5. メッセージング
+  6. 直列化とコレクション
+  7. 非同期処理
+  8. ネットワーク通信
+  9. データベース
+  10. テスト
 3. **実務編**
   1. デバッグ
   2. アーキテクチャ設計
