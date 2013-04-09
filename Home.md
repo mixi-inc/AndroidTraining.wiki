@@ -26,3 +26,10 @@
   5. セキュリティ
   6. 自動ビルド
   7. クラウド同期
+
+### 参考文献
+
+- [Android Developers](http://developer.android.com/index.html)
+- [プログラミング Android](http://amzn.to/wr7Yi6)
+- [Android Security](http://amzn.to/14TyzvG)
+- [Android UI Cookbook for 4.0 ICS](http://amzn.to/10Pg1WR)
