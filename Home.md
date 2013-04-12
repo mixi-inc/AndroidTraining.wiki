@@ -14,7 +14,7 @@ Android アプリ開発の基礎知識と実務スキルを身に付けるトレ
 2. **基礎編**
   1. [アプリの画面作成](https://github.com/mixi-inc/AndroidTraining/wiki/2.01.-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E7%94%BB%E9%9D%A2%E4%BD%9C%E6%88%90)
   2. アプリのレイアウト作成
-  3. [アプリのリソース管理](https://github.com/mixi-inc/AndroidTraining/wiki/2.02-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9%E7%AE%A1%E7%90%86)
+  3. [アプリのリソース管理](https://github.com/mixi-inc/AndroidTraining/wiki/2.03-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9%E7%AE%A1%E7%90%86)
   4. ActionBarとインタラクション制御
   5. ListViewとViewPager
   6. メッセージング
