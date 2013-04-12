@@ -12,8 +12,8 @@ Android アプリ開発の基礎知識と実務スキルを身に付けるトレ
   3. [Androidプロジェクトの作成](https://github.com/mixi-inc/AndroidTraining/wiki/1.03.-Android%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E4%BD%9C%E6%88%90)
   4. [Androidアプリの基礎知識](https://github.com/mixi-inc/AndroidTraining/wiki/1.04.-Android%E3%81%AE%E5%9F%BA%E7%A4%8E%E7%9F%A5%E8%AD%98)
 2. **基礎編**
-  1. [アプリの画面作成](https://github.com/mixi-inc/AndroidTraining/wiki/2.01.-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E7%94%BB%E9%9D%A2%E4%BD%9C%E6%88%90)
-  2. [アプリのレイアウト作成](https://github.com/mixi-inc/AndroidTraining/wiki/2.02.%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E4%BD%9C%E6%88%90)
+  1. [アプリのレイアウト作成](https://github.com/mixi-inc/AndroidTraining/wiki/2.01.%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E4%BD%9C%E6%88%90)
+  2. [アプリの画面作成](https://github.com/mixi-inc/AndroidTraining/wiki/2.02.-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E7%94%BB%E9%9D%A2%E4%BD%9C%E6%88%90)
   3. [アプリのリソース管理](https://github.com/mixi-inc/AndroidTraining/wiki/2.03-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9%E7%AE%A1%E7%90%86)
   4. [ActionBarとインタラクション制御](https://github.com/mixi-inc/AndroidTraining/wiki/2.04-ActionBar%E3%81%A8%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E5%88%B6%E5%BE%A1)
   5. [ListViewとViewPager](https://github.com/mixi-inc/AndroidTraining/wiki/2.05-ListView%E3%81%A8ViewPager)
