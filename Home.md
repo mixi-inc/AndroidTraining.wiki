@@ -8,7 +8,9 @@ Android アプリ開発の基礎知識と実務スキルを身に付けるトレ
 
 * Eclipse
   * ADT Bundle 版を使用します。
-  * [EGit](http://www.eclipse.org/egit/) プラグインをインストールしておいてください
+  * [EGit](http://www.eclipse.org/egit/) プラグインをインストールしておいてください。
+* Git
+  * [gitコマンド](http://git-scm.com/)が利用できるようにしておいてください。
 
 ### 目次
 
