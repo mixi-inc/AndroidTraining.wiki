@@ -11,7 +11,7 @@
   3. [アプリのリソース管理](https://github.com/mixi-inc/AndroidTraining/wiki/2.03-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9%E7%AE%A1%E7%90%86)
   4. [ActionBarとインタラクション制御](https://github.com/mixi-inc/AndroidTraining/wiki/2.04-ActionBar%E3%81%A8%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E5%88%B6%E5%BE%A1)
   5. [ListViewとViewPager](https://github.com/mixi-inc/AndroidTraining/wiki/2.05-ListView%E3%81%A8ViewPager)
-  6. メッセージング
+  6. メッセージングと通知
   7. 直列化とコレクション、永続化
   8. 非同期処理
   9. ネットワーク通信
