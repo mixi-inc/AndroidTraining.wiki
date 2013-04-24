@@ -25,12 +25,12 @@ Android アプリ開発の基礎知識と実務スキルを身に付けるトレ
   11. [テスト](https://github.com/mixi-inc/AndroidTraining/wiki/2.11.-%E3%83%86%E3%82%B9%E3%83%88)
 3. **実務編**
   1. デバッグ
-  2. アーキテクチャ設計
-  3. ユーザインタフェース設計
-  4. Dependency Injection
-  5. セキュリティ
-  6. 自動ビルド
-  7. クラウド同期
+  2. 続・アプリのレイアウト作成
+  3. アーキテクチャ設計
+  4. ユーザインタフェース設計
+  5. Dependency Injection
+  6. セキュリティ
+  7. 自動ビルド
 4. **付録**
   1. [Git リポジトリからのプロジェクトのインポート](https://github.com/mixi-inc/AndroidTraining/wiki/4.01.-Git-%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E3%81%8B%E3%82%89%E3%81%AE%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88)
   2. [Java の文法の基礎](https://github.com/mixi-inc/AndroidTraining/wiki/4.02.-Java-%E3%81%AE%E6%96%87%E6%B3%95%E3%81%AE%E5%9F%BA%E7%A4%8E)
