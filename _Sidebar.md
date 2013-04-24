@@ -18,8 +18,8 @@
   10. [データベース](https://github.com/mixi-inc/AndroidTraining/wiki/2.10.-%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9)
   11. [テスト](https://github.com/mixi-inc/AndroidTraining/wiki/2.11.-%E3%83%86%E3%82%B9%E3%83%88)
 3. **実務編**
-  1. 続・アプリのレイアウト作成
-  2. デバッグ
+  1. デバッグ
+  2. 続・アプリのレイアウト作成
   3. アーキテクチャ設計
   4. ユーザインタフェース設計
   5. Dependency Injection
