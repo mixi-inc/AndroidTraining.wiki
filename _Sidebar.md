@@ -9,7 +9,7 @@
   1. [アプリのレイアウト作成](https://github.com/mixi-inc/AndroidTraining/wiki/2.01.%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E4%BD%9C%E6%88%90)
   2. [Activity と Fragment](https://github.com/mixi-inc/AndroidTraining/wiki/2.02.-Activity-%E3%81%A8-Fragment)
   3. [アプリのリソース管理](https://github.com/mixi-inc/AndroidTraining/wiki/2.03-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9%E7%AE%A1%E7%90%86)
-  4. [メッセージングと通知](https://github.com/mixi-inc/AndroidTraining/wiki/2.04.-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E3%83%B3%E3%82%B0)
+  4. [メッセージングと通知](https://github.com/mixi-inc/AndroidTraining/wiki/2.04.-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E3%83%B3%E3%82%B0%E3%81%A8%E9%80%9A%E7%9F%A5)
   5. [ActionBarとインタラクション制御](https://github.com/mixi-inc/AndroidTraining/wiki/2.04-ActionBar%E3%81%A8%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E5%88%B6%E5%BE%A1)
   6. [ListViewとViewPager](https://github.com/mixi-inc/AndroidTraining/wiki/2.05-ListView%E3%81%A8ViewPager)
   7. [直列化とコレクション、永続化](https://github.com/mixi-inc/AndroidTraining/wiki/2.07.-%E7%9B%B4%E5%88%97%E5%8C%96%E3%81%A8%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%80%81%E6%B0%B8%E7%B6%9A%E5%8C%96)
