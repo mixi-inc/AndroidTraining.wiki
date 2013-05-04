@@ -24,7 +24,7 @@ Android アプリ開発の基礎知識と実務スキルを身に付けるトレ
   10. [データベース](https://github.com/mixi-inc/AndroidTraining/wiki/2.10.-%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9)
   11. [テスト](https://github.com/mixi-inc/AndroidTraining/wiki/2.11.-%E3%83%86%E3%82%B9%E3%83%88)
 3. **実務編**
-  1. デバッグ と 自動ビルド
+  1. デバッグと自動ビルド
   2. アーキテクチャ設計と DI
   3. 続・アプリのレイアウト作成
   4. ユーザインタフェース設計
