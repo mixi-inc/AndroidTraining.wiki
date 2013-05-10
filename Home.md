@@ -32,6 +32,7 @@ Android アプリ開発の基礎知識と実務スキルを身に付けるトレ
 4. **付録**
   1. [Git リポジトリからのプロジェクトのインポート](https://github.com/mixi-inc/AndroidTraining/wiki/4.01.-Git-%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E3%81%8B%E3%82%89%E3%81%AE%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88)
   2. [Java の文法の基礎](https://github.com/mixi-inc/AndroidTraining/wiki/4.02.-Java-%E3%81%AE%E6%96%87%E6%B3%95%E3%81%AE%E5%9F%BA%E7%A4%8E)
+  3. [仮想デバイスの作成](https://github.com/mixi-inc/AndroidTraining/wiki/4.03.-%E4%BB%AE%E6%83%B3%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%AE%E4%BD%9C%E6%88%90)
 
 ### 課題の取り組み方
 
