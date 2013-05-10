@@ -46,3 +46,4 @@ Android アプリ開発の基礎知識と実務スキルを身に付けるトレ
 - [プログラミング Android](http://amzn.to/wr7Yi6)
 - [Android Security](http://amzn.to/14TyzvG)
 - [Android UI Cookbook for 4.0 ICS](http://amzn.to/10Pg1WR)
+- [Effective Java](http://amzn.to/Sr8iPe)
