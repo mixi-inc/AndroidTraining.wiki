@@ -32,6 +32,7 @@ Android アプリ開発の基礎知識と実務スキルを身に付けるトレ
   5. [セキュリティ](https://github.com/mixi-inc/AndroidTraining/wiki/3.05.-%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3)
   6. [Google API](https://github.com/mixi-inc/AndroidTraining/wiki/3.06.-Google-API)
   7. [Google Play Services](https://github.com/mixi-inc/AndroidTraining/wiki/3.07.-Google-Play-Services)
+4. **デザイナー編**
 
 A. **付録**
   1. [Git リポジトリからのプロジェクトのインポート](https://github.com/mixi-inc/AndroidTraining/wiki/A.01.-Git-%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E3%81%8B%E3%82%89%E3%81%AE%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88)
