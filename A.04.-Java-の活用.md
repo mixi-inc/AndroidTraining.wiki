@@ -6,7 +6,9 @@
 
 - [マルチスレッド](#マルチスレッド)
   - スレッドプール
-  - Double Checked Locking
+  - 遅延初期化
+    - Double Checked Locking
+    - Initialization-on-demand Holder
   - 同期化を支援する仕組み
   - 原子性と可視性
 - [データ構造](#データ構造)
@@ -19,3 +21,6 @@
   - Strategy パターン
   - Enum Factory パターン
   - 列挙型とコレクションフレームワーク
+
+## マルチスレッド
+
