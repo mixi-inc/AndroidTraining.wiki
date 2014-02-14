@@ -47,7 +47,30 @@ UI のイベントに応じてネットワークやデータベース等へア�
 
 ### 遅延初期化
 
+通常、メンバ変数の初期化はコンストラクタで行う。しかし、コンストラクタでの処理がパフォーマンスに影響をおよぼす場合、メンバ変数を、それが必要になった時に初めて初期化をするようにすることで、コンストラクタのパフォーマンスを向上させることが出来る。このようなチューニングのノウハウを遅延初期化と言う。
+
+遅延初期化は、シングルトンパターンの実装にも見られる。
+
+このイディオムは、マルチスレッドで正しく動作させるために工夫が必要になるため、特に理由のない限り、必要なければ使わないことが推奨されている。
+
 #### スレッドセーフでない実装
+
+メンバ変数を、必要になったタイミングで初期化する単純な実装は以下のとおり。
+
+```Java
+public class LazyInitializationSample {
+    private Map<String, Object> mMap;
+
+    public LazyInitializationSample() {} // コンストラクタで初期化しない
+
+    public void add(String key, Object data) {
+        if (mMap == null) { // mMap を使う直前で初期化する
+            mMap = new HashMap<String, Object>();
+        }
+        mMap.put(key, data);
+    }
+}
+```
 
 #### Double Checked Locking
 
