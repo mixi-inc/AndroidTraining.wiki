@@ -414,6 +414,71 @@ public class LeakCollectionHolder {
 
 ### WeakReference
 
+Java の参照には強さがあり、通常なにもしないと強参照となり、参照が切れた時点ではじめて GC の対象となる。
+
+しかし、オブジェクトの循環参照を起こすと、互いに参照が保持されるために GC の対象とならず、メモリリークの原因となる。  
+このような状況を防ぐため、参照の強さを弱め、弱い参照からのみ参照されるオブジェクトは GC による回収の対象とする仕組みが用意された。
+
+このような、弱い参照を実現するためのクラスが`WeakReference`である。
+
+```Java
+public class Something {
+    private NestedClass mNested;
+
+    public Something() {
+        mNested = new NestedClass(this);
+    }
+
+    public static class NestedClass {
+        private WeakReference<Something> mSomething; // Something 型のオブジェクトへの弱参照を保持するメンバ変数
+
+        public NestedClass(Something something) {
+            mSomething = new WeakReference<Something>(something); // 弱参照の初期化
+        }
+
+        public void doWithSomething() {
+            Something something = mSomething.get(); // 弱参照から実際の強参照を得る
+            if (something == null) { // Something オブジェクトへの参照が回収済みの場合
+                return; // 既に GC されている場合は何もしない
+            }
+            // 以後スコープを抜けるまでは something は生存が保証される
+        }
+    }
+}
+```
+
+特に、Android では、Activity への参照を`static`な内部クラスで保持するときに用いられる。
+
+```Java
+public class SomeActivity extends Activity {
+    private NestedClass mNestedClass;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        // ...
+
+        mNestedClass = new NestedClass(this);
+    }
+
+    private static class NestedClass {
+        private WeakReference<Activity> mActivity;
+
+        public NestedClass(Activity activity) {
+            mActivity = new WeakReference<Activity>(activity);
+        }
+
+        public void doWithActivityContext() {
+            Activity activity = mActivity.get();
+            if (activity == null) {
+                return;
+            }
+            // ...
+        }
+    }
+}
+```
+
 ### WeakHashMap
 
 ## 列挙型の活用
