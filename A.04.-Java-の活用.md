@@ -267,6 +267,68 @@ public class SomethingImmutable {
 
 ### Builder パターン
 
+多数のメンバ変数を持つオブジェクトを生成する際には、コンストラクタよりも Builder パターンを用いることが推奨されている。  
+このパターンを用いて、イミュータブルなオブジェクトを生成する。
+
+```Java
+public class Something {
+    private final String mName;
+    private final String mLocation;
+    private final int mAge;
+    private final Date mBirthday;
+
+    private Something(Builder builder) {
+        mName = builder.name;
+        mLocation = builder.location;
+        mAge = builder.age;
+        mBirthday = builder.birthday;
+    }
+
+    public String getName() {
+        return mName; // String はイミュータブルなので参照をそのまま返しても問題ない
+    }
+
+    public int getAge() {
+        return mAge;
+    }
+
+    public Date getBirthday() {
+        return new Date(mBirthday.getTime()); // Date はミュータブルなので、防御的コピーをする
+    }
+
+    // Something のビルダー
+    public static class Builder {
+        private final String name;
+        private String location;
+        private int age;
+        private Date birthday;
+
+        public Builder(String name) {
+            this.name = name;
+        }
+
+        public Builder setLocation(final String value) {
+            location = value;
+            return this;
+        }
+
+        public Builder setAge(final int value) {
+            age = value;
+            return this;
+        }
+
+        public Builder setBirthday(final Date value) {
+            birthday = new Date(value.getTime());
+            return this;
+        }
+
+        public Something create() {
+            return new Something(this);
+        }
+    }
+}
+```
+
 ## 参照の管理
 
 ### WeakReference
