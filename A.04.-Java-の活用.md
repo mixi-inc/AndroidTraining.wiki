@@ -21,6 +21,8 @@
   - Defensive Copying
   - Builder パターン
 - [参照の管理](#参照の管理)
+  - 内部クラス
+  - static フィールド
   - WeakReference
   - WeakHashMap
 - [列挙型の活用](#列挙型の活用)
@@ -330,6 +332,10 @@ public class Something {
 ```
 
 ## 参照の管理
+
+### 内部クラス
+
+### static フィールド
 
 ### WeakReference
 
