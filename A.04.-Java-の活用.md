@@ -235,6 +235,8 @@ public class LazyInitializedObject {
 指定した数のスレッドのみが進入できるクリティカルセクションを作る仕組み。
 `synchronized`ブロックは同時に 1 つのスレッドのみが進入できるが、Semaphore は指定した数の進入を許可する。数の指定を 1 とすることで`synchronized`ブロックと同等の排他制御が可能。
 
+`Semaphore#acquire()`によってロックを取得し、指定した回数このメソッドが呼ばれた段階で、以後の呼び出しがブロックされる。`Semaphore#release()`によってロックを開放する。
+
 `TODO: sample code here`
 
 ## データ構造
