@@ -221,7 +221,49 @@ public class LazyInitializedObject {
 
 ### ミュータブルとイミュータブル
 
+ミュータブルとは、オブジェクトの生成後にその状態を変更可能であることで、イミュータブルはその反対に、状態を変更できないこと。
+
+`final`修飾子は、参照を変更不可能にすることを保証するが、オブジェクトの状態を変更不可能にすることは保証しないことに注意する。
+
+イミュータブルなオブジェクトは、生成後に状態の変更ができないため、複数のスレッドで同じイミュータブルなオブジェクトを使用している場合でも安全に使用できる。
+
 ### Defensive Copying
+
+Java ではオブジェクトは参照によって共有されるため、ミュータブルなオブジェクトの参照を共有する場合、誰かがそのオブジェクトに変更を加えた時点で、すべての参照を共有している箇所にその変更の影響が波及してしまう。
+
+以下の例では、初期化や状態の取得時にこの問題を誘発する。
+
+```Java
+public class SomethingMutable {
+    private final List<Object> mList; // 参照は書き換えられないが…
+
+    public SomethingMutable(List<Object> list) {
+        mList = list; // 参照をそのまま渡すので、コンストラクタの呼び出し側で、渡したリストを変更すると、その影響を受けてしまう
+    }
+
+    public List<Object> getList() {
+        return mList; // 参照をそのまま返すので、このメソッドの呼び出し側で、返って来たリストを変更すると、その影響を受けてしまう
+    }
+}
+```
+
+フィールドが保持する参照が変更不可能であること意外にも、参照を通じた変更を許容しないことがイミュータブルであることの条件となるので、以下のように防御的コピーの手法を用いる。
+
+```Java
+public class SomethingImmutable {
+    private final List<Object> mList;
+
+    public SomethingImmutable(List<Object> list) {
+        mList = new ArrayList<Object>(list); // 別のオブジェクトの参照を保持することで、呼び出し側の変更の影響を受けないようにする(防御的コピー)
+        // mList = Arrays.asList(list.toArray()); 配列に変換して再度 List 化する方法もある
+    }
+
+    public List<Object> getList() {
+        return new ArrayList<Object>(mList); // 別のオブジェクトの参照を返すことで、呼び出し側の変更の影響を受けないようにする(防御的コピー)
+        // return Collections.unmodifiableList(mList); // 変更不可能なコレクションを生成するユーティリティを使うことも可
+    }
+}
+```
 
 ### Builder パターン
 
