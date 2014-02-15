@@ -15,6 +15,7 @@
     - Initialization-on-demand Holder
   - 同期化を支援する仕組み
     - CountDownLatch
+    - CyclicBarrier
     - Semaphore
 - [データ構造](#データ構造)
   - ミュータブルとイミュータブル
@@ -217,7 +218,24 @@ public class LazyInitializedObject {
 
 #### CountDownLatch
 
+カウンタが 0 になるまで待ち合わせをするためのオブジェクト。初期値に与えた数から開始し、`CountDownLatch#countDown()`を呼び出すことでカウンタをデクリメントする。待ち合わせは`CountDownLatch#await()`で行い、カウンタが 0 になったタイミングですべてのスレッドが待機状態から実行状態となる。
+
+`CountDownLatch`は再利用しない。再利用を前提とする場合は`CyclicBarrier`を使う。
+
+`TODO: sample code here`
+
+#### CyclicBarrier
+
+指定した数のスレッドが待ち合わせ箇所に到達するまですべてのスレッドを待機させるためのオブジェクト。初期値として、待ち合わせをするスレッド数を与え、`CyclicBarrier#await()`で待機する。指定した数のスレッドが`CyclicBarrier#await()`に到達した時点で、すべてのスレッドが待機状態から実行状態となる。
+
+`TODO: sample code here`
+
 #### Semaphore
+
+指定した数のスレッドのみが進入できるクリティカルセクションを作る仕組み。
+`synchronized`ブロックは同時に 1 つのスレッドのみが進入できるが、Semaphore は指定した数の進入を許可する。数の指定を 1 とすることで`synchronized`ブロックと同等の排他制御が可能。
+
+`TODO: sample code here`
 
 ## データ構造
 
