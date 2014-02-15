@@ -481,6 +481,10 @@ public class SomeActivity extends Activity {
 
 ### WeakHashMap
 
+`HashMap`の key の参照が`WeakReference`となっており、key が回収された時点で対応する value も削除される。value がたとえ協賛症であっても、削除の基準は key の弱参照が回収された時点なので、キャッシュのような使い方には適さない。
+
+使い方は通常の`HashMap`と変わらない。注意すべきは、値を取り出すときに既に key が回収されていることを考慮する必要がある点。
+
 ## 列挙型の活用
 
 ### Singleton パターン
