@@ -83,6 +83,8 @@ public class LazyInitializationSample {
 
 ## データ構造
 
+### ミュータブルとイミュータブル
+
 ### Defensive Copying
 
 ### Builder パターン
