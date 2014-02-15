@@ -216,6 +216,8 @@ public class LazyInitializedObject {
 
 ### 同期化を支援する仕組み
 
+ここでは、言語仕様以外に用意されている同期化のためのユーティリティの概要を説明する。
+
 #### CountDownLatch
 
 カウンタが 0 になるまで待ち合わせをするためのオブジェクト。初期値に与えた数から開始し、`CountDownLatch#countDown()`を呼び出すことでカウンタをデクリメントする。待ち合わせは`CountDownLatch#await()`で行い、カウンタが 0 になったタイミングですべてのスレッドが待機状態から実行状態となる。
@@ -355,7 +357,60 @@ public class Something {
 
 ### 内部クラス
 
+Java には、内部クラスの定義の仕方によって 2 種類の内部クラスがある。
+
+```Java
+class OuterClass {
+    private String mSomeData;
+
+    public void doSomething(NestedClass nested) {
+        System.out.println(nested.mAnotherData); // static な内部クラスのインスタンスのフィールドは private でもアクセスできる
+    }
+
+    public class InnerClass {
+        public void doSomething() {
+            System.out.println(mSomeData); // 内部クラスの外側のクラスのフィールドは内部クラスからアクセスできる
+        }
+    }
+
+    public static class NestedClass {
+        private OuterClass mInstance;
+        private String mAnotherData;
+
+        public void doSomething() {
+            System.out.println(mInstance.mSomeData); // 内部クラスの外側のクラスのフィールドは、インスタンスを経由すれば private でもアクセスできる
+        }
+    }
+}
+
+public class Consumer {
+    public static void main(String[] args) {
+        OuterClass.InnerClass inner = new OuterClass().new InnerClass();
+        OuterClass.NestedClass nested = new OuterClass.NestedClass();
+    }
+}
+```
+
+`static`でない内部クラス(インナークラス)の場合、暗黙のうちに外側のクラスへの参照を持つ。
+この特徴から、あるインスタンスを複数のインスタンスが共有する場合に有用なものとなる。  
+一方で、そのインナークラスのインスタンスへの参照があるかぎり、その外側クラスのインスタンスも開放されなくなるため、メモリリークを誘発しやすくもある。
+
 ### static フィールド
+
+`static`なフィールドは、ガーベジコレクションの対象とはならず、初期化後はメモリ上に存在し続ける。
+
+この時、以下の様に、コレクションを`static`なフィールドとして保持すると、メモリリークの原因となり得る。
+
+```Java
+public class LeakCollectionHolder {
+    // 保持するデータがずっと参照され続けるため、コレクションの中身をクリアするか、コレクションそのものを null としないかぎり GC されなくなる
+    private static List<String> LIST = new ArrayList<String>();
+
+    public void addToList(String data) {
+        LIST.add(data);
+    }
+}
+```
 
 ### WeakReference
 
