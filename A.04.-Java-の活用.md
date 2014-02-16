@@ -622,6 +622,48 @@ public class Main {
 }
 ```
 
+インスタンスではなく、型トークンを持たせることで、DI フレームワークによる On-Demand-Injection が可能。
+
+```Java
+enum Factory {
+    HOGE(0, HogeObject.class),
+    FUGA(1, FugaObject.class);
+    // Null Object パターンを実装するならば、UNKNOWN(-1, UnknownObject.class);
+
+    private final int mTypeId;
+    private final Class<? extends SomeInterface> mClass;
+
+    private Factory(int typeId, Class<? extends SomeInterface> clazz) {
+        mTypeId = typeId;
+        mClass = clazz;
+    }
+
+    public static Factory valueOf(int typeId) { // Factory の実体を、id から逆引きする
+        for (Factory factory : values()) {
+            if (factory.getTypeId() == typeId) {
+                return factory;
+            }
+        }
+        throw new IllegalArgumentException("unknown type id");
+        // あるいは、Null Object パターンに基いた実装をするのも OK
+        // return UNKNOWN;
+    }
+
+    public static int getTypeCount() {
+        return values().length;
+    }
+
+    public int getTypeId() {
+        return mTypeId;
+    }
+
+    public SomeInterface getInstance(Context context) {
+        return RoboGuice.getInjector(context).getInstance(mClass);
+        // return Proton.getInjector(context).getInstance(mClass);
+    }
+}
+```
+
 ### 列挙型とコレクションフレームワーク
 
 ## アノテーション
