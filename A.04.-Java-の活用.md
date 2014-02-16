@@ -666,6 +666,34 @@ enum Factory {
 
 ### 列挙型とコレクションフレームワーク
 
+列挙型で列挙したオブジェクトをコレクションの中で取り扱う場合は、通常のコレクションクラスではなく、専用のコレクションクラスを使う。
+
+`Set`には`EnumSet`、`Map`には`EnumMap`があり、それぞれ enum 専用にパフォーマンスのチューニングが施されている。
+
+```Java
+enum Hoge {
+    FOO,BAR,BAZ,QUX,QUUX;
+}
+
+public class Main {
+    public static void main(String[] args) {
+        // enum が含まれる Set の生成
+        Set<Hoge> part = EnumSet.of(Hoge.FOO, Hoge.BAR); // (FOO | BAR)
+        Set<Hoge> all = EnumSet.allOf(Hoge.class); // (FOO | BAR | BAZ | QUX | QUUX)
+        Set<Hoge> empty = EnumSet.noneOf(Hoge.class); // ()
+        Set<Hoge> copy = EnumSet.copyOf(part); // (FOO | BAR)
+        Set<Hoge> complement = EnumSet.complementOf(part); // (BAZ | QUX | QUUX)
+        Set<Hoge> range = EnumSet.range(Hoge.BAR, Hoge.QUX); // (BAR | BAZ | QUX), 引数の順序を逆にすると IllegalArgumentException
+
+        // enum を key とする Map の生成
+        Map<Hoge, Object> map = new EnumMap(Hoge.class);
+        for (Hoge hoge : Hoge.values()) {
+            map.put(hoge, hoge.name());
+        }
+    }
+}
+```
+
 ## アノテーション
 
 ## New I/O
