@@ -494,23 +494,133 @@ public class SomeActivity extends Activity {
 列挙型は、列挙したオブジェクトが`public static final`な扱いとなるため、そのままでも Singleton パターンをできる。
 
 ```Java
-public enum Singletons {
-    HogeSingleton {
+public enum Hogehoge {
+    SINGLETON; // Hogehoge クラスの public static final なフィールドとして扱われる
+
+    public void doSomething() {}
+}
+```
+
+### Strategy パターン
+
+`abstract`なメソッドを作ることが出来るので、以下のような実装をすると Strategy が組める。
+
+```Java
+public enum Hogehoge {
+    TYPE_A {
         @Override
-        public void doSomething() {}
+        public void doSomething() {
+        }
     },
-    FugaSingleton {
+    TYPE_B {
         @Override
-        public void doSomething() {}
+        public void doSomething() {
+        }
     };
 
     public abstract void doSomething();
 }
 ```
 
-### Strategy パターン
+列挙オブジェクトが増えると煩雑になりがちなので、以下のように戦略を委譲する。
+
+```Java
+public enum Hogehoge {
+    TYPE_A(Strategy.A),
+    TYPE_B(Strategy.B); // 戦略が同じであれば、この列挙を増やすだけでよい
+
+    private final Strategy mStrategy;
+
+    private Hogehoge(Strategy strategy) {
+        mStrategy = strategy;
+    }
+
+    public void doSomething() {
+        mStrategy.do();
+    }
+
+    private enum Strategy {
+        A {
+            @Override
+            public void do() {
+            }
+        },
+        B {
+            @Override
+            public void do() {
+            }
+        };
+
+        public abstract void do();
+    }
+}
+```
 
 ### Enum Factory パターン
+
+`enum`のフィールドに、生成したいクラスのインスタンスを持たせることで、Factory を実現する。
+
+```Java
+enum Factory {
+    HOGE(0, new HogeObject()),
+    FUGA(1, new FugaObject());
+    // Null Object パターンを実装するならば、UNKNOWN(-1, new UnknownObject());
+
+    private final int mTypeId;
+    private final SomeInterface mInstance;
+
+    private Factory(int typeId, SomeInterface instance) {
+        mTypeId = typeId;
+        mInstance = instance;
+    }
+
+    public static Factory valueOf(int typeId) { // Factory の実体を、id から逆引きする
+        for (Factory factory : values()) {
+            if (factory.getTypeId() == typeId) {
+                return factory;
+            }
+        }
+        throw new IllegalArgumentException("unknown type id");
+        // あるいは、Null Object パターンに基いた実装をするのも OK
+        // return UNKNOWN;
+    }
+
+    public static int getTypeCount() {
+        return values().length;
+    }
+
+    public int getTypeId() {
+        return mTypeId;
+    }
+
+    public SomeInterface getInstance() {
+        return mInstance;
+    }
+}
+
+interface SomeInterface {
+    public void doSomething();
+}
+
+class HogeObject implements SomeInterface {
+    @Override
+    public void doSomething() {}
+}
+
+class FugaObject implements SomeInterface {
+    @Override
+    public void doSomething() {}
+}
+
+public class Main {
+    public static void main(String[] args) {
+        for (int i = 0; i < Factory.getTypeCount(); i++) {
+            Factory factory = factory.valueOf(i);
+            factory.getInstance().doSomething();
+        }
+    }
+}
+```
 
 ### 列挙型とコレクションフレームワーク
 
