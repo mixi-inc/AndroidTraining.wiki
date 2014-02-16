@@ -487,7 +487,26 @@ public class SomeActivity extends Activity {
 
 ## 列挙型の活用
 
+列挙型の特性を活かした各種のデザインパターンの実装がある。
+
 ### Singleton パターン
+
+列挙型は、列挙したオブジェクトが`public static final`な扱いとなるため、そのままでも Singleton パターンをできる。
+
+```Java
+public enum Singletons {
+    HogeSingleton {
+        @Override
+        public void doSomething() {}
+    },
+    FugaSingleton {
+        @Override
+        public void doSomething() {}
+    };
+
+    public abstract void doSomething();
+}
+```
 
 ### Strategy パターン
 
