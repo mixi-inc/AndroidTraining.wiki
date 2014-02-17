@@ -46,6 +46,17 @@
     - @RunWith
     - @Before
     - @After
+- [例外](#例外)
+  - 標準実行時例外の使用
+    - ArithmeticException
+    - ArrayIndexOutOfBoundsException
+    - ClassCastException
+    - IllegalArgumentException
+    - IllegalStateException
+    - NullPointerException
+    - NumberFormatException
+    - StringIndexOutOfBoundsException
+    - UnsupportedOperationException
 - [New I/O](#New I/O)
   - バッファ
   - チャネル
@@ -792,6 +803,49 @@ JUnit4 で使用されるアノテーション。
 JUnit4 で使用されるアノテーション。
 
 テストケース実行後に必ず実行される、テストケースの事後処理メソッドであることを示す。
+
+## 例外
+
+### 標準実行時例外の使用
+
+Java の標準 API で提供されている実行時例外を使用することで、API における例外の標準化ができる。
+
+#### ArithmeticException
+
+ゼロ除算など、算術計算処理中の例外的状況を示すために使われる。  
+
+#### ArrayIndexOutOfBoundsException
+
+配列のサイズを超えた index を用いて配列にアクセスしようとした場合にスローされる。
+
+#### ClassCastException
+
+明示的キャストが失敗した場合（継承関係にないサブクラスへのキャスト）にスローされる。
+
+#### IllegalArgumentException
+
+引数に誤りがあることを示す例外。
+
+#### IllegalStateException
+
+オブジェクトの状態が不正であることを示す例外。
+メソッドの実行時、オブジェクトが持つフィールドが不正な値である場合にスローされる。
+
+#### NullPointerException
+
+`null`値に対する操作を示す例外。
+
+#### NumberFormatException
+
+文字列が、数字への変換が不可能なフォーマットであるにもかかわらず、数字への変換が行われることを示す例外。
+
+#### StringIndexOutOfBoundsException
+
+文字列の長さを超えた index を使用した文字列へのアクセスを示す例外。
+
+#### UnsupportedOperationException
+
+メソッドが未実装であることを示す例外。
 
 ## New I/O
 
