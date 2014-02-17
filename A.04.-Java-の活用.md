@@ -33,6 +33,14 @@
   - 列挙型とコレクションフレームワーク
   - 列挙型とパフォーマンス
 - [アノテーション](#アノテーション)
+  - 標準アノテーションの使用
+    - @Override
+    - @SuppressWarnings
+    - @Deprecated
+  - その他のアノテーションの使用
+    - @Nullable
+    - @NotNull
+    - @Inject
 - [New I/O](#New I/O)
   - バッファ
   - チャネル
@@ -709,6 +717,22 @@ public class Main {
 単純な`int`型定数の列挙の置き換えとして用いると、コストパフォーマンスが悪くなるため、Android のような少メモリ環境では敢えて使用を控える傾向がある。
 
 ## アノテーション
+
+### 標準アノテーションの使用
+
+#### @Override
+
+#### @SuppressWarnings
+
+#### @Deprecated
+
+### その他のアノテーションの使用
+
+#### @Nullable
+
+#### @NotNull
+
+#### @Inject
 
 ## New I/O
 
