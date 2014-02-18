@@ -885,6 +885,19 @@ try {
 
 ### バッファ
 
+`boolean`以外のプリミティブ型データを保持するための仕組み。  
+`int`に対応するバッファクラスのクラス名に注意する。
+
+|クラス名|対応する型|
+|-------|--------|
+|`ByteBuffer`|`byte`|
+|`CharBuffer`|`char`|
+|`ShortBuffer`|`short`|
+|`IntBuffer`|`int`|
+|`LongBuffer`|`long`|
+|`FloatBuffer`|`float`|
+|`DoubleBuffer`|`double`|
+
 ### チャネル
 
 ## New I/O2
