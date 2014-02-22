@@ -23,6 +23,7 @@
   - Builder パターン
   - Cloneable
   - Serializable
+  - float と double
 - [参照の管理](#参照の管理)
   - 内部クラス
   - static フィールド
@@ -452,6 +453,8 @@ public class AnotherThing extends Something {
 最後に、`Object#clone()`もコピーコンストラクタも、マルチスレッド環境下における同期化は自分で実装する必要が有ることに留意する。
 
 ### Serializable
+
+### float と double
 
 ## 参照の管理
 
