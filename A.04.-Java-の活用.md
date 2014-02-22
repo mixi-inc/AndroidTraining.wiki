@@ -21,6 +21,8 @@
   - ミュータブルとイミュータブル
   - Defensive Copying
   - Builder パターン
+  - Cloneable
+  - Serializable
 - [参照の管理](#参照の管理)
   - 内部クラス
   - static フィールド
@@ -379,6 +381,75 @@ public class Something {
     }
 }
 ```
+### Cloneable
+
+このインタフェースを実装したクラスは、自身のオブジェクトの複製を生成できることを保証する。`Cloneable`はそのためのマーカインタフェース。
+
+もともと、`Object#clone()`というメソッドが定義されており、複製のためのメソッド自体は`Cloneable`インタフェースによって定義されるものではないが、`Cloneable`でないオブジェクトで`Object#clone()`を呼ぶと`CloneNotSupportedException`がスローされる。
+
+また、`Object#clone()`は`protected`なメソッドであるが、`Cloneable`を実装したクラスでオーバライドする際は、アクセス修飾子を`public`にする必要がある。
+
+これらのことから、`Cloneable`は自身のオブジェクトの複製を生成できることを保証するためのインタフェースではあるものの、その実生成を保証するためには、作成者による正規の手順での実装が求められる点に留意しなければならないため、もし、このインタフェースを実装しただけのクラスがあったとするならば、使用する側は、複製の生成は必ずしも成功するとは限らないことを意識しなければならない。
+
+複製の生成を許可した際、一般的には、以下の式が期待値通りになることが普通であるが、絶対ではない。
+
+```java
+Something original = new Something();
+Something cloned = original.clone();
+
+System.out.println(original == cloned); // オブジェクトの複製なので、参照が異なることから false
+System.out.println(original.getClass() == cloned.getClass()); // オブジェクトの複製なので、型自体は同一であり、型情報は VM 上で唯一であることから true
+System.out.println(original.equals(cloned)); // 複製直後の状態は同じになるので true だが、状態に変化があり、equals() と hashCode() で規定される条件が変われば false ともなり得る
+```
+
+`Object#clone()`の実体は`native`メソッドであり、内部的に`memcpy`を用いてオブジェクトのコピーを生成している(JVM, Dalvik)。このため、プリミティブ型データはそのまま深い複製(ディープコピー)の扱いとなるが、参照型は浅い複製(シャローコピー、オブジェクト自体を新規に生成せず、参照だけをコピーする)となる。基本的に、`Object#clone()`が生成するのは、浅い複製である。よって、何らかの参照型オブジェクトをフィールドに持つクラスで、ディープコピーをする必要がある場合には、別途そのためのメソッドの定義と実装を行う必要がある。このことで、ディープコピーを複製したオブジェクトのフィールドへセットする必要性から、フィールドが不変（`final`）とすることができなくなることもある。
+
+また、`Cloneable`が保証するのは、自身の型のコピーを生成することなので、`Object#clone()`でコンストラクタを用いるのは間違いや混乱を生みやすい。
+
+以下のように実装する。
+
+```Java
+public Something implements Cloneable {
+    private int mData;
+
+    @Override
+    public Something clone() {
+        try {
+            return (Something) super.clone();
+        } catch (CloneNotSupportedException e) {
+            // Cloneable であるならば起こり得ない例外
+            throw new AssertionError("exception has been thrown unexpectedly.", e);
+        }
+    }
+}
+```
+
+もしこの`Something`を継承する場合、以下のように実装する。
+
+```Java
+public class AnotherThing extends Something {
+    private long mTimestamp;
+
+    @Override
+    public AnotherThing clone() {
+        return (AnotherThing) super.clone();
+    }
+}
+```
+
+`AnotherThing#clone()`を呼び出した場合、親クラスのフィールドのみではなく、自分のクラスのフィールドもコピーされる。
+
+`Object#clone()`の戻り値が`Object`であるのに対し、各クラスの実装は、その型を戻り値としている。これは、Java 5 からの機能（共編戻り値型）であるので、1.4 以前の環境では正しくない。ただし、Java 5 以降の環境では正しく動作し、かつ、このような実装は推奨されるべきものとして、基本的なノウハウとなっている。
+
+> クライアントのためにライブラリーができることを、決してクライアントにさせてはいけない [Effective Java]
+
+この原則に従って、`clone()`を呼び出した側でキャストさせるのではなく、`clone()`の実装の中でキャストする。
+
+参照型オブジェクトをフィールドに持つクラスを`Cloneable`にする場合、`String`型のようなイミュータブルなオブジェクト以外は、参照を共有してしまうことに危険が伴うことが多い。なぜなら、複製を作っても、参照するオブジェクトは同じであるので、カプセル化が容易に破壊されてしまう為である。使用者は、本来なら独立したオブジェクトであると思って様々な操作をすることが想定されるが、`Object#clone()`によるコピーは単なる参照のコピーなので、共有されたオブジェクトを操作してしまうことになる。また、プリミティブ型とはいえ、何らかのユニークなデータを保持するようなフィールドは、複製の生成時に書き換えられる必要が有る。これは完全にそのフィールドの表す意味に依存するため、プログラマが適切に判断して実装しなければならない。
+
+このように、`Cloneable`と`Object#clone()`の実装は非常に複雑なので、コピーコンストラクタ(自身の型のオブジェクトを引数に持ち、そのオブジェクトからデータを取り出して自身のオブジェクトのフィールドにセットするコンストラクタ)やコピーファクトリーを検討することが望ましい。
+
+### Serializable
 
 ## 参照の管理
 
