@@ -28,7 +28,7 @@ Android アプリ開発の基礎知識と実務スキルを身に付けるトレ
   12. [Handler と Looper](https://github.com/mixi-inc/AndroidTraining/wiki/2.12.-Handler-%E3%81%A8-Looper)
   13. [WebView](https://github.com/mixi-inc/AndroidTraining/wiki/2.13.-WebView)
   14. AccountManager
-  15. ContentProvider の発展
+  15. [ContentProvider の発展](https://github.com/mixi-inc/AndroidTraining/wiki/2.15.-ContentProvider-%E3%81%AE%E7%99%BA%E5%B1%95)
 3. **実務編**
   1. [デバッグと自動ビルド](https://github.com/mixi-inc/AndroidTraining/wiki/3.01.-%E3%83%87%E3%83%90%E3%83%83%E3%82%B0%E3%81%A8%E8%87%AA%E5%8B%95%E3%83%93%E3%83%AB%E3%83%89)
   2. [アーキテクチャ設計と DI](https://github.com/mixi-inc/AndroidTraining/wiki/3.02.-%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3%E8%A8%AD%E8%A8%88%E3%81%A8-DI)
