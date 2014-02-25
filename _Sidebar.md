@@ -31,6 +31,7 @@
   5. [セキュリティ](https://github.com/mixi-inc/AndroidTraining/wiki/3.05.-%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3)
   6. [Google API](https://github.com/mixi-inc/AndroidTraining/wiki/3.06.-Google-API)
   7. [Google Play Services](https://github.com/mixi-inc/AndroidTraining/wiki/3.07.-Google-Play-Services)
+  8. [クラウド同期]()
 4. **デザイナー編**
 
 A. **付録**
