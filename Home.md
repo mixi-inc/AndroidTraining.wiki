@@ -31,7 +31,9 @@ Android アプリ開発の基礎知識と実務スキルを身に付けるトレ
   14. AccountManager
   15. [ContentProvider の発展](https://github.com/mixi-inc/AndroidTraining/wiki/2.15.-ContentProvider-%E3%81%AE%E7%99%BA%E5%B1%95)
 3. **実務編**
-  1. [デバッグと自動ビルド](https://github.com/mixi-inc/AndroidTraining/wiki/3.01.-%E3%83%87%E3%83%90%E3%83%83%E3%82%B0%E3%81%A8%E8%87%AA%E5%8B%95%E3%83%93%E3%83%AB%E3%83%89)
+  1. デバッグと自動ビルド
+      * [Eclipse](https://github.com/mixi-inc/AndroidTraining/wiki/3.01.-%E3%83%87%E3%83%90%E3%83%83%E3%82%B0%E3%81%A8%E8%87%AA%E5%8B%95%E3%83%93%E3%83%AB%E3%83%89-(-Eclipse-))
+      * [Android Studio](https://github.com/mixi-inc/AndroidTraining/wiki/3.01.-%E8%87%AA%E5%8B%95%E3%83%93%E3%83%AB%E3%83%89-(-Android-Studio-))
   2. [アーキテクチャ設計と DI](https://github.com/mixi-inc/AndroidTraining/wiki/3.02.-%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3%E8%A8%AD%E8%A8%88%E3%81%A8-DI)
   3. [続・アプリのレイアウト作成](https://github.com/mixi-inc/AndroidTraining/wiki/3.03.-%E7%B6%9A%E3%83%BB%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E4%BD%9C%E6%88%90)
   4. [ユーザインタフェース設計](https://github.com/mixi-inc/AndroidTraining/wiki/3.04.-%E3%83%A6%E3%83%BC%E3%82%B6%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%95%E3%82%A7%E3%83%BC%E3%82%B9%E8%A8%AD%E8%A8%88)
