@@ -26,6 +26,7 @@ Android アプリ開発の基礎知識と実務スキルを身に付けるトレ
   9. [ネットワーク通信](https://github.com/mixi-inc/AndroidTraining/wiki/2.09.-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E9%80%9A%E4%BF%A1)
   10. [データベース](https://github.com/mixi-inc/AndroidTraining/wiki/2.10.-%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9)
   11. [テスト](https://github.com/mixi-inc/AndroidTraining/wiki/2.11.-%E3%83%86%E3%82%B9%E3%83%88)
+    * [Android Studio](https://github.com/mixi-inc/AndroidTraining/wiki/2.11.-%E3%83%86%E3%82%B9%E3%83%88%EF%BC%88-Android-Studio-%EF%BC%89)
   12. [Handler と Looper](https://github.com/mixi-inc/AndroidTraining/wiki/2.12.-Handler-%E3%81%A8-Looper)
   13. [WebView](https://github.com/mixi-inc/AndroidTraining/wiki/2.13.-WebView)
   14. AccountManager
