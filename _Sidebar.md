@@ -23,7 +23,7 @@
     * [Android Studio](https://github.com/mixi-inc/AndroidTraining/wiki/2.11.-%E3%83%86%E3%82%B9%E3%83%88%EF%BC%88-Android-Studio-%EF%BC%89)
   12. [Handler と Looper](https://github.com/mixi-inc/AndroidTraining/wiki/2.12.-Handler-%E3%81%A8-Looper)
   13. [WebView](https://github.com/mixi-inc/AndroidTraining/wiki/2.13.-WebView)
-  14. AccountManager
+  14. [AccountManager](https://github.com/mixi-inc/AndroidTraining/wiki/2.14.-AccountManager)
   15. [ContentProvider の発展](https://github.com/mixi-inc/AndroidTraining/wiki/2.15.-ContentProvider-%E3%81%AE%E7%99%BA%E5%B1%95)
 3. **実務編**
   1. デバッグと自動ビルド
