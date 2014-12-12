@@ -1,3 +1,6 @@
+# GitHub Pagesへ移行しました[こちら](http://mixi-inc.github.io/AndroidTraining/)へお願いします。
+wikiの方はしばらくしたら消していきます
+
 Android アプリ開発の基礎知識と実務スキルを身に付けるトレーニングコース
 
 ## Welcome to Android Development Training Course!
