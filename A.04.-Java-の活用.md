@@ -1,3 +1,6 @@
+# GitHub Pagesへ移行しました[mixi-inc.github.io](http://mixi-inc.github.io/AndroidTraining/appendix/A.04.advanced-java.html)へお願いします。
+wikiの方はしばらくしたら消していきます
+
 この章では、より発展的な Java の活用と実践について簡単に解説します。  
 数々の API の使い方と合わせて、様々なプラクティスやイディオムについても含まれます。
 
