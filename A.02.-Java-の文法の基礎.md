@@ -1,3 +1,6 @@
+# GitHub Pagesへ移行しました[mixi-inc.github.io](http://mixi-inc.github.io/AndroidTraining/appendix/A.02.basic-java.html)へお願いします。
+wikiの方はしばらくしたら消していきます
+
 この章では、Java の文法の基礎を簡単に解説します。
 
 参考：[Effective Java](http://amzn.to/Sr8iPe)
