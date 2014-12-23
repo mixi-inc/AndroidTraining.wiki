@@ -1,3 +1,6 @@
+# GitHub Pagesへ移行しました[mixi-inc.github.io](http://mixi-inc.github.io/AndroidTraining/appendix/A.03.how-to-create-avd.html)へお願いします。
+wikiの方はしばらくしたら消していきます
+
 この章では、Android のエミュレータで動作させる仮想デバイスの作成について解説します。
 
 ## 仮想デバイスの管理
