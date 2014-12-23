@@ -1,3 +1,6 @@
+# GitHub Pagesへ移行しました[mixi-inc.github.io](http://mixi-inc.github.io/AndroidTraining/appendix/A.01.import-from-git-for-eclipse.html)へお願いします。
+wikiの方はしばらくしたら消していきます
+
 この章では、Eclipse 上で、Git リポジトリからプロジェクトをインポートする手順を解説します。
 
 ## Git リポジトリからのインポート
