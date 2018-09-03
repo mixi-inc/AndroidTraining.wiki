@@ -1,0 +1,1 @@
+# GitHub Pagesへ移行しました[mixi-inc.github.io](http://mixi-inc.github.io/AndroidTraining/)へお願いします。
